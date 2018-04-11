@@ -5,13 +5,11 @@ date: "4/11/2018"
 output: html_document
 ---
 
-Here is Homework 11
+Here is Homework 11. The data I will be using is Julian Days to bud flush for different genotypes of Balsam Poplar across a variety of lengths of chilling.
 
 ```{r}
 # Preliminaries
 library(ggplot2)
-library(lme4)
-library(lmerTest)
 library(ggthemes)
 
 
